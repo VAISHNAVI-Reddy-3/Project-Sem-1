@@ -1,0 +1,6 @@
+@import 'variables';
+@import 'functions';   // ✅ THIS LINE WAS MISSING
+@import 'mixins';
+@import 'animations';
+@import 'base';
+@import 'components';

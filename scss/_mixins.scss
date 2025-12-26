@@ -1,0 +1,15 @@
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin button($bg) {
+  background: $bg;
+  color: white;
+  padding: 12px 22px;
+  border-radius: $radius;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
